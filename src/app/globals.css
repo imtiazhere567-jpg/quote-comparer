@@ -411,3 +411,61 @@ details > summary::-webkit-details-marker {
 @utility animate-step-in {
   animation: step-in 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
+
+/* ---------------------------------------------------------------- tables on phones
+   Tables marked .stack-table become one card per row below 640px, so nothing scrolls sideways.
+   Each cell shows its column name (data-label, filled in by <StackTableLabels />). */
+@media (max-width: 639px) {
+  .stack-table {
+    min-width: 0 !important;
+    width: 100%;
+  }
+  .stack-table thead {
+    display: none;
+  }
+  .stack-table tbody,
+  .stack-table tr {
+    display: block;
+  }
+  .stack-table tr {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .stack-table td {
+    display: block;
+    padding: 3px 0 !important;
+    border: 0 !important;
+    width: auto !important;
+    text-align: right;
+  }
+  /* the column name sits on the left; the cell's own content stays together on the right */
+  .stack-table td::before {
+    content: attr(data-label);
+    float: left;
+    margin-right: 12px;
+    color: var(--color-muted);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.7;
+    text-align: left;
+  }
+  .stack-table td::after {
+    content: "";
+    display: block;
+    clear: both;
+  }
+  .stack-table td:first-child,
+  .stack-table td[colspan] {
+    display: block;
+    text-align: left;
+    padding-bottom: 6px !important;
+  }
+  .stack-table td:first-child::before,
+  .stack-table td[colspan]::before,
+  .stack-table td[data-label=""]::before {
+    content: none;
+  }
+  .stack-table td > * {
+    min-width: 0;
+  }
+}

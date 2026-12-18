@@ -80,7 +80,7 @@ async function Progress({ params }: { params: Promise<{ id: string }> }) {
     : [...new Set(tasks.map((t) => t.stage))].map((name) => ({ name, tasks: tasks.filter((t) => t.stage === name) }));
 
   return (
-    <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
+    <div className="grid items-start gap-6 grid-cols-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_340px]">
       <div className="min-w-0 space-y-5">
         {/* overall */}
         <div className="hero-panel relative overflow-hidden rounded-[14px] px-5 py-5">

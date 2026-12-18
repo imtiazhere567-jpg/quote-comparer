@@ -13,8 +13,8 @@ export const metadata: Metadata = {
     "Send one scope to your sub-contractors, compare their rates line by line, award the work and send your client a clean quote.",
 };
 
-// Applies the saved colour scheme before first paint (no flash).
-const themeScript = `try{var t=localStorage.getItem("bidlevel-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}`;
+// One fixed colour scheme (Forest + Sand). Clears any colour a visitor picked with the old selector.
+const themeScript = `try{localStorage.removeItem("bidlevel-theme")}catch(e){}`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

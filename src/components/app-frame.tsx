@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import { Menu, X } from "lucide-react";
 import { Logo } from "./ui";
-import { ThemeSwitcher } from "./theme-switcher";
 
 /** Sidebar + top bar shell. The sidebar slides in as a drawer below the lg breakpoint. */
 export function AppFrame({
@@ -59,7 +58,6 @@ export function AppFrame({
             {logo}
           </span>
           <div className="ml-auto flex items-center gap-2.5">
-            <ThemeSwitcher />
             {headerRight}
           </div>
         </header>

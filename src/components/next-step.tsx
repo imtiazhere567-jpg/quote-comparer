@@ -39,7 +39,7 @@ export function NextStep({ action, step, of, jobId, demo }: { action: NextAction
       >
         <Icon className="size-5" />
       </span>
-      <div className="min-w-0 flex-1">
+      <div className="min-w-[200px] flex-1">
         <p className={`text-[11px] font-semibold tracking-[0.08em] uppercase ${action.waiting ? "text-subtle" : "text-brand-soft-fg"}`}>
           {action.waiting ? "Waiting" : "Next step"} · step {Math.min(step, of)} of {of}
         </p>
@@ -79,7 +79,7 @@ export function NextStep({ action, step, of, jobId, demo }: { action: NextAction
         ))}
       {demo && (
         <div className="flex w-full flex-wrap items-center gap-3 rounded-[10px] border border-dashed border-border-strong bg-surface-2 px-4 py-2.5">
-          <p className="min-w-0 flex-1 text-[13px] text-muted">
+          <p className="min-w-[200px] flex-1 text-[13px] text-muted">
             <span className="font-semibold text-foreground">Demo:</span> {demo.hint}
           </p>
           <a href={demo.href} className="btn-primary">

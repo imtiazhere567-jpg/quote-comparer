@@ -36,7 +36,7 @@ async function Areas() {
         title="Service areas"
         description="Where your company works. Homeowners outside these areas see “Sorry, we don't work in this area yet”. Add cities as the company grows."
       />
-      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_360px]">
+      <div className="grid items-start gap-6 grid-cols-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_360px]">
         <div className="space-y-6">
           {(["US", "UK"] as const).map((c) => {
             const list = areas.filter((a) => a.country === c);

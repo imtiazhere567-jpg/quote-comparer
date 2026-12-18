@@ -24,7 +24,7 @@ export function PagedTable({
   return (
     <div className="card overflow-hidden">
       <div className="overflow-x-auto">
-        <table className="w-full border-separate border-spacing-0 text-sm" style={{ minWidth }}>
+        <table className="stack-table w-full border-separate border-spacing-0 text-sm" style={{ minWidth }}>
           <thead>{head}</thead>
           <tbody>{paged.rows}</tbody>
         </table>

@@ -34,7 +34,7 @@ export function JobTabs({
         ];
 
   return (
-    <nav className="mt-7 flex gap-7 overflow-x-auto border-b border-border" aria-label="Job sections">
+    <nav className="mt-7 flex flex-wrap gap-2 sm:flex-nowrap sm:gap-7 sm:border-b sm:border-border" aria-label="Job sections">
       {tabs.map(({ href, label, count }) => {
         const active = pathname === href;
         return (
@@ -42,8 +42,10 @@ export function JobTabs({
             key={href}
             href={href}
             aria-current={active ? "page" : undefined}
-            className={`-mb-px inline-flex shrink-0 items-center gap-2 border-b-2 px-0.5 py-3 text-sm font-semibold whitespace-nowrap transition ${
-              active ? "border-foreground text-foreground" : "border-transparent text-muted hover:text-foreground"
+            className={`inline-flex shrink-0 items-center gap-2 rounded-full border px-3.5 py-2 text-sm font-semibold whitespace-nowrap transition sm:-mb-px sm:rounded-none sm:border-0 sm:border-b-2 sm:px-0.5 sm:py-3 ${
+              active
+                ? "border-hero bg-hero text-hero-num sm:border-foreground sm:bg-transparent sm:text-foreground"
+                : "border-border-strong bg-surface text-muted hover:text-foreground sm:border-transparent sm:bg-transparent"
             }`}
           >
             {label}

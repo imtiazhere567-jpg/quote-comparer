@@ -41,7 +41,7 @@ async function NewJobForm() {
       ];
 
   return (
-    <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
+    <div className="grid items-start gap-6 grid-cols-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_340px]">
       <form action={createJob} className="card">
         <div className="border-b border-border px-6 py-5">
           <PageHeader title="New project" description="Tell us about the project. You'll add the work items on the next screen." />

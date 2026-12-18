@@ -48,7 +48,7 @@ async function Bids({ params }: { params: Promise<{ id: string }> }) {
       .reduce((sum, r) => sum + r.unit_rate * (scope.find((s) => s.id === r.scope_item_id)?.quantity ?? 0), 0);
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_360px]">
+    <div className="grid gap-6 grid-cols-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_360px]">
       {open && invites.length === 0 && subs.length > 0 && scope.length > 0 && <RequestBidsAction jobId={job.id} />}
       <section className="min-w-0 space-y-4">
         {invites.length === 0 ? (

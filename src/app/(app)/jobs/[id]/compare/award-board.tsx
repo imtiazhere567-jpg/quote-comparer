@@ -206,7 +206,7 @@ export function AwardBoard({
   /* ---------------------------------------------------------------- price table */
   const matrix = (interactive: boolean) => (
     <div className="overflow-x-auto">
-      <table className="w-full min-w-[880px] border-separate border-spacing-0 text-sm">
+      <table className="stack-table w-full min-w-[880px] border-separate border-spacing-0 text-sm">
         <thead>
           <tr>
             <th className="w-[240px] border-b border-border bg-surface-2 px-5 py-3 text-left align-bottom">

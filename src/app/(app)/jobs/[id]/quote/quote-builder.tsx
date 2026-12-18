@@ -87,7 +87,7 @@ export function QuoteBuilder({
   }
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
+    <div className="grid gap-6 grid-cols-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_340px]">
       {confirmDialog}
       <NextStepAction path={`/jobs/${jobId}/quote`}>
         <button onClick={() => save(true)} disabled={pending || missing > 0 || !ownerReady} className="btn-primary">
@@ -101,7 +101,7 @@ export function QuoteBuilder({
           <p className="text-xs text-muted">Pre-filled from the awarded bids. Change any line, e.g. for work you do yourself.</p>
         </div>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[640px] border-separate border-spacing-0 text-sm">
+          <table className="stack-table w-full min-w-[640px] border-separate border-spacing-0 text-sm">
             <thead>
               <tr className="text-xs text-muted">
                 <th className="border-b border-border bg-surface-2 px-5 py-2.5 text-left font-medium">Item</th>

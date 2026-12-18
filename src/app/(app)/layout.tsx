@@ -1,3 +1,4 @@
+import { StackTableLabels } from "@/components/stack-table-labels";
 import { AutoRefresh } from "@/components/auto-refresh";
 import Link from "next/link";
 import { Suspense } from "react";
@@ -29,6 +30,7 @@ export default function AppLayout({ children }: LayoutProps<"/">) {
     >
       {children}
       <AutoRefresh />
+      <StackTableLabels />
     </AppFrame>
   );
 }

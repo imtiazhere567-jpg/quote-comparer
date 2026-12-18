@@ -34,7 +34,7 @@ async function WorkList({ params }: { params: Promise<{ id: string }> }) {
   const canEditDetails = isContractor || job.status === "draft";
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
+    <div className="grid gap-6 grid-cols-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_340px]">
       <div className="min-w-0 space-y-4">
         {!canEdit && (
           <Callout tone="info">

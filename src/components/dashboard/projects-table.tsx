@@ -53,7 +53,7 @@ export function ProjectsTable({ projects, bids, role }: { projects: ProjectRow[]
         </label>
       </div>
 
-      <div className="flex gap-1 overflow-x-auto border-b border-border px-4 py-2" role="tablist">
+      <div className="flex flex-wrap gap-1 border-b border-border px-4 py-2" role="tablist">
         {TABS.map((t) => {
           const count = projects.filter((p) => t.match(p.status)).length;
           const on = tab === t.id;
@@ -85,7 +85,7 @@ export function ProjectsTable({ projects, bids, role }: { projects: ProjectRow[]
         </div>
       ) : (
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[760px] border-separate border-spacing-0 text-sm">
+          <table className="stack-table w-full min-w-[760px] border-separate border-spacing-0 text-sm">
             <thead>
               <tr className="text-left text-xs text-muted">
                 <th className="border-b border-border bg-surface-2 px-5 py-2.5 font-medium">Project</th>

@@ -125,7 +125,7 @@ async function Subcontractors() {
         description="Your private list of trades. Only you can see it."
       />
 
-      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
+      <div className="grid items-start gap-6 grid-cols-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_380px]">
         {subs.length === 0 ? (
           <Empty icon={Users} title="No sub-contractors yet">
             Add the trades you work with. You&apos;ll pick from this list when

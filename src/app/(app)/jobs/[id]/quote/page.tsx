@@ -207,7 +207,7 @@ function QuoteDocument({ job, quote, lines, parties }: { job: Job; quote: OwnerQ
       )}
 
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[600px] border-separate border-spacing-0 text-sm">
+        <table className="stack-table w-full min-w-[600px] border-separate border-spacing-0 text-sm">
           <thead>
             <tr className="text-xs text-muted">
               <th className="border-b border-border px-6 py-3 text-left font-medium sm:px-8">Description</th>
